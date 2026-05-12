@@ -1,0 +1,29 @@
+{
+  "expo": {
+    "android": {
+      "adaptiveIcon": {
+        "backgroundColor": "#ffffff",
+        "foregroundImage": "./assets/images/icon2.png"
+      }
+    },
+    "assetBundlePatterns": ["**/*"],
+    "icon": "./assets/images/icon2.png",
+    "ios": {
+      "supportsTablet": true
+    },
+    "name": "UNImate",
+    "orientation": "portrait",
+    "owner": "UNImate",
+    "platforms": ["android", "ios"],
+    "plugins": ["expo-router"],
+    "scheme": "unimate",
+    "slug": "UNImate",
+    "splash": {
+      "backgroundColor": "#7b56b5",
+      "image": "./assets/images/logosinfindo.png",
+      "resizeMode": "contain"
+    },
+    "userInterfaceStyle": "light",
+    "version": "1.0.0"
+  }
+}
